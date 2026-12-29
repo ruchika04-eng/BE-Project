@@ -90,7 +90,7 @@ This can result in missed defects and inconsistent quality decisions.
 Part 1 – PLC-Based Bottle Filling Automation
 | Component                       |    Quantity | Purpose                      |
 | ------------------------------- | ----------: | ---------------------------- |
-| Siemens S7-1200 PLC (CPU 1212C) |           1 | Main control unit            |
+| Allen-Bradley MicroLogix1400PLC  |           1 | Main control unit            |
 | 24V DC SMPS                     |           1 | PLC/control power supply     |
 | DC Geared Motor                 |           1 | Conveyor drive               |
 | Conveyor Belt                   |           1 | Bottle transportation        |
